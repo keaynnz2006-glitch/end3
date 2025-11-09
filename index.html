@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Bánh Mì Responsive</title>
+    <style>
+        
+    
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f5f5f5;
+        }
+
+        h1 {
+            margin: 20px 0;
+        }
+
+       
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 10px;
+        }
+
+      
+        .div-box {
+            width: 90%;
+            margin: 10px auto;
+            background-color: #fff;
+            border: 1px solid #ccc;
+            padding: 10px;
+        }
+
+        /* Hình ảnh trong div */
+        .div-box img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* ================================
+           Media Query #1 - Tablet (>= 772px)
+        ================================ */
+        @media all and (min-width: 772px) {
+            .div-box {
+                width: 45%;               /* 2 div nằm ngang */
+                display: inline-block;
+                vertical-align: top;
+                margin: 2%;
+            }
+
+            .div-box img {
+                max-height: 30vh;         /* không quá 30% chiều cao viewport */
+                width: auto;              /* giữ tỉ lệ ảnh */
+            }
+        }
+
+        /* ================================
+           Media Query #2 - Desktop (>= 998px)
+        ================================ */
+        @media all and (min-width: 998px) {
+            .div-box {
+                width: 30%;               /* 3 div nằm ngang */
+                margin: 1.5%;
+            }
+
+         
+        }
+    </style>
+</head>
+<body>
+
+<h1>Thư viện Bánh Mì</h1>
+
+<div class="container">
+    <div class="div-box">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.30TL40U7cP6Bfh2yMm7MDQHaE8?pid=Api&P=0&h=180" alt="Bánh mì 1">
+    </div>
+    <div class="div-box">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.uaX27TRSphKy9aN-jCXR4gHaEK?pid=Api&P=0&h=180" alt="Bánh mì 2">
+    </div>
+    <div class="div-box">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.lqik_Zubn2tUE_RnOhZJ7AHaD4?pid=Api&P=0&h=180" alt="Bánh mì 3">
+    </div>
+</div>
+
+</body>
+</html>
